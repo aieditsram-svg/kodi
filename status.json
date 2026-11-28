@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 10:55 UTC",
-  "fingerprint": "89bc63e76d6e03516754d725c63729dc",
+  "updated_at": "2026-11-28 18:40 UTC",
+  "fingerprint": "82b33f8520966cf14e096f0ae133eacb",
   "total": 1904,
-  "working": 1724,
-  "in_grace_period": 14,
-  "dead": 180,
-  "hd_channels": 687,
+  "working": 1726,
+  "in_grace_period": 24,
+  "dead": 178,
+  "hd_channels": 688,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -35,12 +35,12 @@
     "Gujarati": {
       "total": 48,
       "working": 46,
-      "hd": 19
+      "hd": 20
     },
     "Hindi": {
       "total": 745,
-      "working": 672,
-      "hd": 246
+      "working": 674,
+      "hd": 245
     },
     "Kannada": {
       "total": 72,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 149,
-      "working": 132,
-      "hd": 55
+      "working": 133,
+      "hd": 56
     },
     "Marathi": {
       "total": 46,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 191,
-      "working": 174,
+      "working": 173,
       "hd": 66
     },
     "Urdu": {
@@ -215,6 +215,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "BRK News (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/BRKNEWS/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -238,11 +243,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Manipur (576p)",
@@ -410,11 +410,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Goldmines Movies (576p)",
-      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Good News Today (720p)",
       "url": "https://aajtaklive.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3196cced-ce29-4219-9809-f07ccdaa02b9/vglive-sk-848805/master.m3u8",
       "reason": "HTTP 404"
@@ -527,11 +522,6 @@
     {
       "name": "Kasargod Vision (576p)",
       "url": "https://live.skystream.in/live/kasaragodvsn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Kerala Today TV (1080p)",
-      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
       "reason": "HTTP 404"
     },
     {
