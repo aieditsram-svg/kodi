@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29 07:09 UTC",
-  "fingerprint": "2b71d424e6cc6955b1627423f8ee7916",
+  "updated_at": "2026-11-29 16:14 UTC",
+  "fingerprint": "d7426fb4d5fe76b791121341cc36f1ba",
   "total": 1906,
   "working": 1721,
-  "in_grace_period": 51,
+  "in_grace_period": 44,
   "dead": 185,
   "hd_channels": 683,
   "languages": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 130,
-      "hd": 54
+      "hd": 55
     },
     "Gujarati": {
       "total": 48,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 745,
       "working": 675,
-      "hd": 244
+      "hd": 243
     },
     "Kannada": {
       "total": 72,
@@ -665,6 +665,11 @@
       "reason": "URLError"
     },
     {
+      "name": "NM Media Channel HD (1080p)",
+      "url": "https://live.skystream.in/live/newmedia2924/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
@@ -937,11 +942,6 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "VCV (720p) [Not 24/7]",
-      "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
