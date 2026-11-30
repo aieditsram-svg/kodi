@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29 22:43 UTC",
-  "fingerprint": "0644ef4bedce6bebb8a58354adcae0ea",
-  "total": 1906,
-  "working": 1691,
-  "in_grace_period": 9,
+  "updated_at": "2026-11-30 03:44 UTC",
+  "fingerprint": "2cf352272386b02787728cf0d32f66a7",
+  "total": 1908,
+  "working": 1693,
+  "in_grace_period": 22,
   "dead": 215,
-  "hd_channels": 681,
+  "hd_channels": 685,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 129,
-      "hd": 54
+      "hd": 55
     },
     "Gujarati": {
       "total": 48,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 649,
-      "hd": 243
+      "working": 648,
+      "hd": 244
     },
     "Kannada": {
       "total": 72,
@@ -53,9 +53,9 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 149,
-      "working": 132,
-      "hd": 55
+      "total": 151,
+      "working": 134,
+      "hd": 57
     },
     "Marathi": {
       "total": 46,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 168,
-      "working": 153,
+      "working": 152,
       "hd": 56
     },
     "Santali": {
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 191,
-      "working": 171,
+      "working": 173,
       "hd": 66
     },
     "Urdu": {
@@ -470,6 +470,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Fast1 (576p)",
+      "url": "https://samitaorigin.tangotv.in/FAST1/SAMITAORIGIN/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "First India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H1STINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -685,6 +690,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Manoranjan TV (576p)",
+      "url": "https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mastiii (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
       "reason": "TimeoutError"
@@ -803,16 +813,6 @@
       "name": "Pratham News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Prime9 News (1080p)",
-      "url": "https://stream.ottlive.co.in/prime9news/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Prime9 News (1080p)",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8",
-      "reason": "HTTP 504"
     },
     {
       "name": "PTC News (576p) [Geo-blocked]",
