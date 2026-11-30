@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30 03:44 UTC",
-  "fingerprint": "2cf352272386b02787728cf0d32f66a7",
+  "updated_at": "2026-11-30 14:34 UTC",
+  "fingerprint": "5ebd6f49eed12ea6568aa47e37505269",
   "total": 1908,
-  "working": 1693,
-  "in_grace_period": 22,
-  "dead": 215,
-  "hd_channels": 685,
+  "working": 1695,
+  "in_grace_period": 19,
+  "dead": 213,
+  "hd_channels": 687,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 90,
-      "hd": 45
+      "working": 91,
+      "hd": 46
     },
     "Bhojpuri": {
       "total": 33,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 648,
+      "working": 647,
       "hd": 244
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 151,
-      "working": 134,
-      "hd": 57
+      "working": 135,
+      "hd": 58
     },
     "Marathi": {
       "total": 46,
@@ -75,12 +75,12 @@
     "Other": {
       "total": 32,
       "working": 24,
-      "hd": 15
+      "hd": 14
     },
     "Punjabi": {
       "total": 168,
-      "working": 152,
-      "hd": 56
+      "working": 153,
+      "hd": 57
     },
     "Santali": {
       "total": 2,
@@ -275,11 +275,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "City Channel HD (1080p)",
-      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Colors Bangla (1080p)",
       "url": "http://103.16.24.4:8083/12.m3u8",
       "reason": "HTTP 404"
@@ -470,11 +465,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Fast1 (576p)",
-      "url": "https://samitaorigin.tangotv.in/FAST1/SAMITAORIGIN/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "First India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H1STINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -605,6 +595,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Ishwar Bhakti TV (720p)",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Jaihind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8",
       "reason": "HTTP 403"
@@ -687,11 +682,6 @@
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -865,6 +855,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Sadhna Plus News (720p)",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sadhna Plus News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -958,11 +953,6 @@
       "name": "Soham TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Sony Aath (1080p)",
-      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Sony Aath (576p)",
