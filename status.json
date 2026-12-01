@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01 05:01 UTC",
-  "fingerprint": "63fdff932d3f0465be08449a701a8083",
-  "total": 1842,
-  "working": 1678,
-  "in_grace_period": 17,
-  "dead": 164,
-  "hd_channels": 673,
+  "updated_at": "2026-12-01 23:42 UTC",
+  "fingerprint": "057fdbb58728d8069cea8202fd479746",
+  "total": 1844,
+  "working": 1685,
+  "in_grace_period": 40,
+  "dead": 159,
+  "hd_channels": 678,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 714,
-      "working": 636,
-      "hd": 238
+      "working": 640,
+      "hd": 239
     },
     "Kannada": {
       "total": 69,
       "working": 64,
-      "hd": 27
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -53,9 +53,9 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 143,
-      "working": 132,
-      "hd": 55
+      "total": 145,
+      "working": 135,
+      "hd": 58
     },
     "Marathi": {
       "total": 45,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 55
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 184,
       "working": 169,
-      "hd": 62
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -135,11 +135,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "All Time Movies (576p)",
-      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Anand Wari TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8",
       "reason": "HTTP 403"
@@ -173,11 +168,6 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (576p)",
@@ -367,7 +357,7 @@
     {
       "name": "FashionTV (576p)",
       "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Fast1 (576p)",
@@ -730,16 +720,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -773,11 +753,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
