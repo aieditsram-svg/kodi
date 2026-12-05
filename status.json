@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 19:00 UTC",
-  "fingerprint": "3d4e54e6616fdbeadcb46e2e54d8eae5",
+  "updated_at": "2026-12-05 01:42 UTC",
+  "fingerprint": "e135bc891448f7dae5ab6185dc8e5379",
   "total": 1840,
-  "working": 1673,
-  "in_grace_period": 26,
-  "dead": 167,
-  "hd_channels": 670,
+  "working": 1664,
+  "in_grace_period": 23,
+  "dead": 176,
+  "hd_channels": 665,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 55
     },
     "Gujarati": {
       "total": 48,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 712,
-      "working": 632,
+      "working": 630,
       "hd": 234
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 132,
-      "hd": 56
+      "working": 130,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 161,
-      "working": 154,
-      "hd": 56
+      "working": 150,
+      "hd": 53
     },
     "Santali": {
       "total": 2,
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 147,
-      "hd": 71
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 181,
@@ -238,6 +238,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -415,6 +420,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Goldmines Movies (576p)",
+      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Good News Today (720p)",
       "url": "https://aajtaklive.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3196cced-ce29-4219-9809-f07ccdaa02b9/vglive-sk-848805/master.m3u8",
       "reason": "HTTP 404"
@@ -443,6 +453,11 @@
       "name": "Gujarat First (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGUJARATFIRST/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Hebron TV (1080p)",
+      "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Hi Dost! (576p)",
@@ -508,6 +523,11 @@
       "name": "Kairali Arabia (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Kalika TV (576p)",
+      "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Kanak News (576p)",
@@ -650,6 +670,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "Prameya News7 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8",
       "reason": "HTTP 403"
@@ -667,6 +692,21 @@
     {
       "name": "Public Music (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Punjabi Music HD (720p)",
+      "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Punjabi TV (720p)",
+      "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Punjabi TV (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -752,6 +792,11 @@
     {
       "name": "Shemaroo TV (576p)",
       "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shree Hazur Sahibji (720p)",
+      "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
