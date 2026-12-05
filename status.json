@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 09:49 UTC",
-  "fingerprint": "790de3e6b6d3b1c6995789357e64a134",
+  "updated_at": "2026-12-05 18:28 UTC",
+  "fingerprint": "170c547fd23da921778013834d26aabe",
   "total": 1840,
-  "working": 1657,
-  "in_grace_period": 18,
-  "dead": 183,
-  "hd_channels": 663,
+  "working": 1661,
+  "in_grace_period": 29,
+  "dead": 179,
+  "hd_channels": 661,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 100,
       "working": 88,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 13
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 712,
-      "working": 626,
+      "working": 630,
       "hd": 234
     },
     "Kannada": {
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 130,
-      "hd": 53
+      "working": 129,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 19
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -89,13 +89,13 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 144,
-      "hd": 68
+      "working": 145,
+      "hd": 69
     },
     "Telugu": {
       "total": 181,
       "working": 167,
-      "hd": 63
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
@@ -190,11 +190,6 @@
       "reason": "RemoteDisconnected"
     },
     {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Movies (1080p)",
       "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
       "reason": "URLError"
@@ -248,11 +243,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -745,14 +735,14 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Raj TV (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
+    },
+    {
+      "name": "Real News Kerala (1080p) [Not 24/7]",
+      "url": "https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
@@ -815,16 +805,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shree Hazur Sahibji (720p)",
       "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
       "reason": "HTTP 404"
@@ -868,6 +848,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -952,11 +937,6 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "VCV (720p) [Not 24/7]",
-      "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
