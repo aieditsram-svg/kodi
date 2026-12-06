@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 08:02 UTC",
-  "fingerprint": "05c8f97ce3279826c607da860833b6e4",
+  "updated_at": "2026-12-06 17:00 UTC",
+  "fingerprint": "8357c64015ca6ada5668ca4e7ac10f75",
   "total": 1851,
-  "working": 1669,
-  "in_grace_period": 27,
-  "dead": 182,
-  "hd_channels": 665,
+  "working": 1672,
+  "in_grace_period": 19,
+  "dead": 179,
+  "hd_channels": 666,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 88,
+      "working": 89,
       "hd": 45
     },
     "Bhojpuri": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 639,
+      "working": 640,
       "hd": 236
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 128,
-      "hd": 54
+      "working": 130,
+      "hd": 55
     },
     "Marathi": {
       "total": 45,
@@ -99,7 +99,7 @@
     },
     "Urdu": {
       "total": 21,
-      "working": 20,
+      "working": 21,
       "hd": 6
     }
   },
@@ -290,11 +290,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "DD Urdu (576p)",
-      "url": "https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Dharsan TV (720p)",
       "url": "https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8",
       "reason": "HTTP 403"
@@ -415,11 +410,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Goldmines Movies (576p)",
-      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Good News Today (720p)",
       "url": "https://aajtaklive.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3196cced-ce29-4219-9809-f07ccdaa02b9/vglive-sk-848805/master.m3u8",
       "reason": "HTTP 404"
@@ -448,6 +438,11 @@
       "name": "Gujarat First (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGUJARATFIRST/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Harvest USA (576p)",
+      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Hebron TV (1080p)",
@@ -635,6 +630,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (720p)",
+      "url": "https://network10.livebox.co.in/network10outhls/live.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -730,11 +730,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "R Plus (768p)",
-      "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -800,11 +795,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Shalom (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3SHALOMTVINDIA/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Shekinah TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHEKINAHTV/index.m3u8",
       "reason": "HTTP 403"
@@ -858,11 +848,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
