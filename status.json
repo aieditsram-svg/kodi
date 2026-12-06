@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 18:28 UTC",
-  "fingerprint": "170c547fd23da921778013834d26aabe",
-  "total": 1840,
-  "working": 1661,
-  "in_grace_period": 29,
-  "dead": 179,
-  "hd_channels": 661,
+  "updated_at": "2026-12-06 00:29 UTC",
+  "fingerprint": "93a1721ebcadd3ed353535fc62a8afe2",
+  "total": 1851,
+  "working": 1671,
+  "in_grace_period": 24,
+  "dead": 180,
+  "hd_channels": 660,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,11 +15,11 @@
     "Bengali": {
       "total": 100,
       "working": 88,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
-      "total": 33,
-      "working": 31,
+      "total": 34,
+      "working": 32,
       "hd": 12
     },
     "Chhattisgarhi": {
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
-      "hd": 55
+      "working": 126,
+      "hd": 52
     },
     "Gujarati": {
       "total": 48,
@@ -38,9 +38,9 @@
       "hd": 19
     },
     "Hindi": {
-      "total": 712,
-      "working": 630,
-      "hd": 234
+      "total": 720,
+      "working": 639,
+      "hd": 235
     },
     "Kannada": {
       "total": 69,
@@ -88,14 +88,14 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 162,
-      "working": 145,
-      "hd": 69
+      "total": 163,
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
-      "total": 181,
-      "working": 167,
-      "hd": 62
+      "total": 182,
+      "working": 168,
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -143,11 +143,6 @@
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "All Time Movies (576p)",
-      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Anand Wari TV (576p)",
@@ -203,11 +198,6 @@
       "name": "B4U Movies (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Music (1080p)",
-      "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "B4U Music (576p)",
@@ -490,6 +480,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Indywood TV (720p)",
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "INews (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -593,6 +588,11 @@
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "MediBizTV (720p)",
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Mercy TV (576p)",
@@ -988,6 +988,11 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "NDTV India (576p)",
+      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
