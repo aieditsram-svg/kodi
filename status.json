@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 00:29 UTC",
-  "fingerprint": "93a1721ebcadd3ed353535fc62a8afe2",
+  "updated_at": "2026-12-06 08:02 UTC",
+  "fingerprint": "05c8f97ce3279826c607da860833b6e4",
   "total": 1851,
-  "working": 1671,
-  "in_grace_period": 24,
-  "dead": 180,
-  "hd_channels": 660,
+  "working": 1669,
+  "in_grace_period": 27,
+  "dead": 182,
+  "hd_channels": 665,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 100,
       "working": 88,
-      "hd": 43
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 34,
       "working": 32,
-      "hd": 12
+      "hd": 13
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 720,
       "working": 639,
-      "hd": 235
+      "hd": 236
     },
     "Kannada": {
       "total": 69,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
+      "working": 128,
       "hd": 54
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 18
+      "hd": 19
     },
     "Nepali": {
       "total": 6,
@@ -75,7 +75,7 @@
     "Other": {
       "total": 31,
       "working": 24,
-      "hd": 15
+      "hd": 14
     },
     "Punjabi": {
       "total": 161,
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 168,
-      "hd": 63
+      "working": 167,
+      "hd": 64
     },
     "Urdu": {
       "total": 21,
@@ -238,6 +238,11 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "BVG (576p)",
+      "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
@@ -725,6 +730,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "R Plus (768p)",
+      "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -780,11 +790,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sansad TV 1 HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8",
       "reason": "TimeoutError"
@@ -793,6 +798,11 @@
       "name": "Sarv Dharam Sangam (720p)",
       "url": "https://live.castmaxcloud.com/live/sdsangam2.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Shalom (576p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3SHALOMTVINDIA/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Shekinah TV (576p)",
@@ -930,6 +940,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "TV9 Telugu (576p)",
+      "url": "https://streams.tangotv.in/TV9TELUGU/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Valam TV Dayro (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8",
       "reason": "HTTP 403"
@@ -988,11 +1003,6 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "NDTV India (576p)",
-      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
