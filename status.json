@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 17:00 UTC",
-  "fingerprint": "8357c64015ca6ada5668ca4e7ac10f75",
+  "updated_at": "2026-12-06 23:12 UTC",
+  "fingerprint": "9d57de827c351de079b68183f2fa4d18",
   "total": 1851,
-  "working": 1672,
-  "in_grace_period": 19,
-  "dead": 179,
-  "hd_channels": 666,
+  "working": 1670,
+  "in_grace_period": 10,
+  "dead": 181,
+  "hd_channels": 664,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 640,
-      "hd": 236
+      "working": 639,
+      "hd": 235
     },
     "Kannada": {
       "total": 69,
@@ -74,7 +74,7 @@
     },
     "Other": {
       "total": 31,
-      "working": 24,
+      "working": 23,
       "hd": 14
     },
     "Punjabi": {
@@ -570,6 +570,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Manoranjan TV (576p)",
+      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mastiii (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
       "reason": "TimeoutError"
@@ -668,6 +673,11 @@
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "NewStar (576p)",
+      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "NewsX World (576p)",
