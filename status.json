@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 23:12 UTC",
-  "fingerprint": "9d57de827c351de079b68183f2fa4d18",
-  "total": 1851,
-  "working": 1670,
-  "in_grace_period": 10,
-  "dead": 181,
-  "hd_channels": 664,
+  "updated_at": "2026-12-07 04:18 UTC",
+  "fingerprint": "f81b171feb75d0d86c2086946ad15a47",
+  "total": 1850,
+  "working": 1672,
+  "in_grace_period": 26,
+  "dead": 178,
+  "hd_channels": 662,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -38,9 +38,9 @@
       "hd": 19
     },
     "Hindi": {
-      "total": 720,
-      "working": 639,
-      "hd": 235
+      "total": 719,
+      "working": 640,
+      "hd": 236
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 130,
-      "hd": 55
+      "working": 131,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 12
+      "hd": 11
     },
     "Other": {
       "total": 31,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 182,
       "working": 167,
-      "hd": 64
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -133,11 +133,6 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -570,11 +565,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Mastiii (576p) [Geo-blocked]",
       "url": "https://tvsen3.aynaott.com/er7jmpVF/index.m3u8",
       "reason": "TimeoutError"
@@ -848,11 +838,6 @@
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sony Sports Ten 3 Hindi (1080p)",
-      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Spondon (1080p)",
