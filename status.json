@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08 04:39 UTC",
-  "fingerprint": "6e1e1449ad64bf06c6b156f48b7da031",
+  "updated_at": "2026-12-08 15:57 UTC",
+  "fingerprint": "2ff2d2db83ecc7fa1291b71063f19376",
   "total": 1849,
-  "working": 1681,
-  "in_grace_period": 31,
-  "dead": 168,
-  "hd_channels": 673,
+  "working": 1677,
+  "in_grace_period": 47,
+  "dead": 172,
+  "hd_channels": 674,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,13 +14,13 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 88,
-      "hd": 43
+      "working": 89,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 34,
-      "working": 32,
-      "hd": 13
+      "working": 31,
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -30,11 +30,11 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 53
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
-      "working": 45,
+      "working": 44,
       "hd": 19
     },
     "Hindi": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 130,
-      "hd": 54
+      "working": 131,
+      "hd": 55
     },
     "Marathi": {
       "total": 45,
@@ -75,11 +75,11 @@
     "Other": {
       "total": 30,
       "working": 24,
-      "hd": 15
+      "hd": 14
     },
     "Punjabi": {
       "total": 161,
-      "working": 153,
+      "working": 149,
       "hd": 57
     },
     "Santali": {
@@ -89,12 +89,12 @@
     },
     "Tamil": {
       "total": 163,
-      "working": 147,
-      "hd": 71
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 182,
-      "working": 167,
+      "working": 168,
       "hd": 64
     },
     "Urdu": {
@@ -165,6 +165,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "B4U Bhojpuri Plus (1080p)",
+      "url": "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8",
+      "reason": "HTTP 504"
+    },
+    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
@@ -178,6 +183,11 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (1080p)",
@@ -235,11 +245,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
-      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
       "reason": "HTTP 404"
@@ -273,6 +278,11 @@
       "name": "Dangal TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "DD Girnar (576p)",
+      "url": "https://fta.ektv.in/live/368/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD News (576p)",
@@ -530,6 +540,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Living India News (576p)",
+      "url": "https://streams.tangotv.in/LIVINGINDIANEWS/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Maha Punjabi (576p)",
+      "url": "https://fta.ektv.in/live/640/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mahaa Max (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8",
       "reason": "HTTP 403"
@@ -537,7 +557,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan Grand (576p)",
@@ -600,6 +620,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "N Vision (1080p)",
+      "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -608,11 +633,6 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News 1st (576p)",
@@ -658,11 +678,6 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -825,6 +840,16 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
       "reason": "TimeoutError"
@@ -860,11 +885,6 @@
       "reason": "RemoteDisconnected"
     },
     {
-      "name": "TV9 Telugu (576p)",
-      "url": "https://streams.tangotv.in/TV9TELUGU/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Valam TV Dayro (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8",
       "reason": "HTTP 403"
@@ -887,11 +907,6 @@
     {
       "name": "Win TV (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "ZB Cartoon (1080p)",
-      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -933,6 +948,11 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "ME24 Tamil (720p)",
+      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
