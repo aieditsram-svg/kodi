@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07 15:44 UTC",
-  "fingerprint": "e96fa36c3b5664bbc53e9cffd1951466",
-  "total": 1850,
-  "working": 1683,
-  "in_grace_period": 30,
-  "dead": 167,
+  "updated_at": "2026-12-08 04:39 UTC",
+  "fingerprint": "6e1e1449ad64bf06c6b156f48b7da031",
+  "total": 1849,
+  "working": 1681,
+  "in_grace_period": 31,
+  "dead": 168,
   "hd_channels": 673,
   "languages": {
     "Assamese": {
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 89,
-      "hd": 45
+      "working": 88,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 644,
+      "working": 643,
       "hd": 239
     },
     "Kannada": {
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 131,
+      "working": 130,
       "hd": 54
     },
     "Marathi": {
@@ -73,14 +73,14 @@
       "hd": 12
     },
     "Other": {
-      "total": 31,
+      "total": 30,
       "working": 24,
       "hd": 15
     },
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 56
+      "hd": 57
     },
     "Santali": {
       "total": 2,
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 163,
-      "working": 146,
-      "hd": 70
+      "working": 147,
+      "hd": 71
     },
     "Telugu": {
       "total": 182,
@@ -237,6 +237,11 @@
     {
       "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
       "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "CCV (480p)",
+      "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -435,11 +440,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Hebron TV (1080p)",
-      "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Hi Dost! (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HHIDOST/index.m3u8",
       "reason": "HTTP 403"
@@ -537,7 +537,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan Grand (576p)",
@@ -610,6 +610,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -655,6 +660,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "Prameya News7 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRAMEYANEWS7/index.m3u8",
       "reason": "HTTP 403"
@@ -693,11 +703,6 @@
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
-    },
-    {
-      "name": "Real News Kerala (1080p) [Not 24/7]",
-      "url": "https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
@@ -790,11 +795,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -855,11 +855,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Travelxp Russia (1080p)",
-      "url": "http://stream.mcquack.net/451/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "TV9 Bharatvarsh (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/581061846?profile=pass",
       "reason": "RemoteDisconnected"
@@ -880,6 +875,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "VCV (720p) [Not 24/7]",
+      "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
       "reason": "HTTP 404"
@@ -887,6 +887,11 @@
     {
       "name": "Win TV (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "ZB Cartoon (1080p)",
+      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
       "reason": "HTTP 404"
     },
     {
