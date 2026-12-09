@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09 01:44 UTC",
-  "fingerprint": "fd25ed302020e142b0336d057323aff9",
+  "updated_at": "2026-12-09 13:42 UTC",
+  "fingerprint": "921b57ee34dfbe927660553f2bc9c103",
   "total": 1850,
-  "working": 1674,
-  "in_grace_period": 45,
-  "dead": 176,
-  "hd_channels": 672,
+  "working": 1666,
+  "in_grace_period": 19,
+  "dead": 184,
+  "hd_channels": 667,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 88,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 641,
-      "hd": 239
+      "working": 638,
+      "hd": 237
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 132,
-      "hd": 55
+      "working": 129,
+      "hd": 53
     },
     "Marathi": {
       "total": 45,
@@ -74,13 +74,13 @@
     },
     "Other": {
       "total": 30,
-      "working": 24,
-      "hd": 14
+      "working": 22,
+      "hd": 13
     },
     "Punjabi": {
       "total": 161,
       "working": 148,
-      "hd": 57
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -133,6 +133,11 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -245,6 +250,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "CC NET (1080p)",
+      "url": "https://live.skystream.in/live/ccnet7082/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
       "reason": "HTTP 404"
@@ -278,6 +288,11 @@
       "name": "Dangal TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -535,11 +550,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
@@ -675,6 +685,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "NewStar (576p)",
+      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "NewsX World (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8",
       "reason": "HTTP 403"
@@ -688,6 +703,11 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -785,6 +805,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -823,6 +853,11 @@
       "name": "STV Haryana News (576p)",
       "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -872,7 +907,7 @@
     {
       "name": "Thanima (1080p)",
       "url": "https://live.skystream.in/live/thanimatvtvm/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Thanthi TV (576p)",
@@ -927,6 +962,11 @@
     {
       "name": "Win TV (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zee Bangla HD (720p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/ZeeBangla/index.m3u8",
       "reason": "HTTP 404"
     },
     {
