@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08 15:57 UTC",
-  "fingerprint": "2ff2d2db83ecc7fa1291b71063f19376",
-  "total": 1849,
-  "working": 1677,
-  "in_grace_period": 47,
-  "dead": 172,
-  "hd_channels": 674,
+  "updated_at": "2026-12-09 01:44 UTC",
+  "fingerprint": "fd25ed302020e142b0336d057323aff9",
+  "total": 1850,
+  "working": 1674,
+  "in_grace_period": 45,
+  "dead": 176,
+  "hd_channels": 672,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 89,
-      "hd": 45
+      "working": 88,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 53
     },
     "Gujarati": {
       "total": 48,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 643,
+      "working": 641,
       "hd": 239
     },
     "Kannada": {
@@ -53,8 +53,8 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 146,
-      "working": 131,
+      "total": 147,
+      "working": 132,
       "hd": 55
     },
     "Marathi": {
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 161,
-      "working": 149,
+      "working": 148,
       "hd": 57
     },
     "Santali": {
@@ -535,6 +535,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Khushboo Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
@@ -620,9 +625,9 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "N Vision (1080p)",
-      "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
-      "reason": "HTTP 503"
+      "name": "Namdhari (404p) [Not 24/7]",
+      "url": "https://namdhari.tv/live/sbs1.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "NDTV India (576p)",
@@ -633,6 +638,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1st (576p)",
@@ -810,6 +820,11 @@
       "reason": "URLError"
     },
     {
+      "name": "STV Haryana News (576p)",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -853,6 +868,11 @@
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Thanima (1080p)",
+      "url": "https://live.skystream.in/live/thanimatvtvm/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Thanthi TV (576p)",
