@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10 04:39 UTC",
-  "fingerprint": "f7047d09a2fd9908face63356f21a0c1",
+  "updated_at": "2026-12-10 20:15 UTC",
+  "fingerprint": "20e23940c96d2d3e4b39dda1eebd2764",
   "total": 1846,
-  "working": 1670,
-  "in_grace_period": 16,
-  "dead": 176,
-  "hd_channels": 670,
+  "working": 1674,
+  "in_grace_period": 19,
+  "dead": 172,
+  "hd_channels": 666,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 100,
       "working": 88,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 12
+      "hd": 10
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 53
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 640,
-      "hd": 239
+      "working": 643,
+      "hd": 237
     },
     "Kannada": {
       "total": 69,
       "working": 63,
-      "hd": 26
+      "hd": 27
     },
     "Konkani": {
       "total": 3,
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 131,
+      "working": 132,
       "hd": 55
     },
     "Marathi": {
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 12
+      "hd": 11
     },
     "Other": {
       "total": 30,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 182,
       "working": 168,
-      "hd": 64
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -133,11 +133,6 @@
       "name": "ABP News (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/326226352?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -268,11 +263,6 @@
       "name": "Dangal TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -630,11 +620,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -813,11 +798,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "STV Haryana News (576p)",
-      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Suriyan TV (576p)",
