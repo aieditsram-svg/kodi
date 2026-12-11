@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10 20:15 UTC",
-  "fingerprint": "20e23940c96d2d3e4b39dda1eebd2764",
+  "updated_at": "2026-12-11 10:22 UTC",
+  "fingerprint": "c1bfeac922fed7b370d93a2e60b3e23c",
   "total": 1846,
-  "working": 1674,
-  "in_grace_period": 19,
-  "dead": 172,
-  "hd_channels": 666,
+  "working": 1675,
+  "in_grace_period": 24,
+  "dead": 171,
+  "hd_channels": 671,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -20,7 +20,7 @@
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 10
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 53
     },
     "Gujarati": {
       "total": 48,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 643,
-      "hd": 237
+      "working": 644,
+      "hd": 239
     },
     "Kannada": {
       "total": 69,
@@ -70,7 +70,7 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 11
+      "hd": 12
     },
     "Other": {
       "total": 30,
@@ -213,11 +213,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -542,7 +537,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan Grand (576p)",
