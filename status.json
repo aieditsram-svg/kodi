@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11 10:22 UTC",
-  "fingerprint": "c1bfeac922fed7b370d93a2e60b3e23c",
+  "updated_at": "2026-12-12 03:32 UTC",
+  "fingerprint": "0e37415a046fc37c02e18284d9891ac7",
   "total": 1846,
-  "working": 1675,
+  "working": 1670,
   "in_grace_period": 24,
-  "dead": 171,
-  "hd_channels": 671,
+  "dead": 176,
+  "hd_channels": 664,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,13 +14,13 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 88,
-      "hd": 44
+      "working": 87,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 12
+      "hd": 11
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -35,12 +35,12 @@
     "Gujarati": {
       "total": 48,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Hindi": {
       "total": 715,
       "working": 644,
-      "hd": 239
+      "hd": 237
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 132,
-      "hd": 55
+      "working": 131,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 30,
-      "working": 22,
-      "hd": 13
+      "working": 21,
+      "hd": 12
     },
     "Punjabi": {
       "total": 161,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 168,
+      "working": 166,
       "hd": 63
     },
     "Urdu": {
@@ -104,6 +104,11 @@
     }
   },
   "dead_channels": [
+    {
+      "name": "6 TV Telugu (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
+      "reason": "HTTP 404"
+    },
     {
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
@@ -243,6 +248,11 @@
       "name": "CVR English (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCVRNEWSENGLISH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "CVR OM Spiritual (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Dangal 2 (576p)",
@@ -470,6 +480,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Jalsha Movies (1080p)",
+      "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Jan TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJANTV/index.m3u8",
       "reason": "HTTP 403"
@@ -537,7 +552,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan Grand (576p)",
@@ -795,6 +810,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -943,6 +963,11 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
