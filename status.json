@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12 03:32 UTC",
-  "fingerprint": "0e37415a046fc37c02e18284d9891ac7",
+  "updated_at": "2026-12-12 18:52 UTC",
+  "fingerprint": "24dfa619162a30bf5cd2fbc45dcf187c",
   "total": 1846,
-  "working": 1670,
-  "in_grace_period": 24,
-  "dead": 176,
-  "hd_channels": 664,
+  "working": 1668,
+  "in_grace_period": 16,
+  "dead": 178,
+  "hd_channels": 667,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -20,7 +20,7 @@
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 11
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -30,17 +30,17 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 53
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
       "working": 44,
-      "hd": 18
+      "hd": 19
     },
     "Hindi": {
       "total": 715,
-      "working": 644,
-      "hd": 237
+      "working": 642,
+      "hd": 238
     },
     "Kannada": {
       "total": 69,
@@ -74,13 +74,13 @@
     },
     "Other": {
       "total": 30,
-      "working": 21,
-      "hd": 12
+      "working": 22,
+      "hd": 13
     },
     "Punjabi": {
       "total": 161,
-      "working": 148,
-      "hd": 57
+      "working": 149,
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 166,
+      "working": 164,
       "hd": 63
     },
     "Urdu": {
@@ -178,6 +178,11 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (576p)",
@@ -455,6 +460,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "HMTV (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -468,6 +478,11 @@
       "name": "India News Punjab/Himachal (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "INews (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "INews (576p)",
@@ -615,11 +630,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Namdhari (404p) [Not 24/7]",
-      "url": "https://namdhari.tv/live/sbs1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -628,6 +638,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1st (576p)",
@@ -658,11 +673,6 @@
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "NewStar (576p)",
-      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "NewsX World (576p)",
@@ -852,7 +862,7 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Tarang TV (576p)",
