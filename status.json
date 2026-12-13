@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13 07:49 UTC",
-  "fingerprint": "7aee634680f5961f28adca2cbc8dc923",
+  "updated_at": "2026-12-13 23:15 UTC",
+  "fingerprint": "c552627db36948e971a81a68d30bff74",
   "total": 1832,
-  "working": 1661,
-  "in_grace_period": 15,
-  "dead": 171,
-  "hd_channels": 665,
+  "working": 1668,
+  "in_grace_period": 24,
+  "dead": 164,
+  "hd_channels": 661,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 98,
       "working": 87,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 12
+      "hd": 11
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 640,
-      "hd": 237
+      "working": 642,
+      "hd": 236
     },
     "Kannada": {
       "total": 68,
@@ -74,12 +74,12 @@
     },
     "Other": {
       "total": 29,
-      "working": 22,
-      "hd": 13
+      "working": 23,
+      "hd": 14
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 151,
       "hd": 56
     },
     "Santali": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 143,
-      "hd": 69
+      "working": 145,
+      "hd": 67
     },
     "Telugu": {
       "total": 179,
@@ -155,11 +155,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Asianet Middle East (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8",
       "reason": "HTTP 403"
@@ -178,11 +173,6 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -610,11 +600,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -647,11 +632,6 @@
     {
       "name": "NewsX World (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "OM TV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -825,16 +805,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
       "reason": "TimeoutError"
@@ -938,11 +908,6 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Citi Channel Online (720p)",
-      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
