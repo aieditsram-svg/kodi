@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13 23:15 UTC",
-  "fingerprint": "c552627db36948e971a81a68d30bff74",
+  "updated_at": "2026-12-14 10:51 UTC",
+  "fingerprint": "4941cd1d9f40ef05ae11f22d4e5adf75",
   "total": 1832,
   "working": 1668,
-  "in_grace_period": 24,
+  "in_grace_period": 20,
   "dead": 164,
-  "hd_channels": 661,
+  "hd_channels": 666,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 98,
       "working": 87,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 11
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 711,
       "working": 642,
-      "hd": 236
+      "hd": 237
     },
     "Kannada": {
       "total": 68,
@@ -90,7 +90,7 @@
     "Tamil": {
       "total": 160,
       "working": 145,
-      "hd": 67
+      "hd": 69
     },
     "Telugu": {
       "total": 179,
