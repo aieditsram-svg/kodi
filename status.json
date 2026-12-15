@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14 10:51 UTC",
-  "fingerprint": "4941cd1d9f40ef05ae11f22d4e5adf75",
+  "updated_at": "2026-12-15 08:04 UTC",
+  "fingerprint": "b61d8cbc98ddb2f263554ab57838689d",
   "total": 1832,
   "working": 1668,
-  "in_grace_period": 20,
+  "in_grace_period": 28,
   "dead": 164,
-  "hd_channels": 666,
+  "hd_channels": 665,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 642,
+      "working": 641,
       "hd": 237
     },
     "Kannada": {
       "total": 68,
       "working": 63,
-      "hd": 27
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 131,
-      "hd": 54
+      "working": 130,
+      "hd": 53
     },
     "Marathi": {
       "total": 44,
@@ -89,12 +89,12 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 145,
-      "hd": 69
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 179,
-      "working": 162,
+      "working": 163,
       "hd": 62
     },
     "Urdu": {
@@ -233,11 +233,6 @@
       "name": "CVR English (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCVRNEWSENGLISH/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "CVR OM Spiritual (576p)",
-      "url": "https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Dangal 2 (576p)",
@@ -500,6 +495,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Kerala Today TV (1080p)",
+      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -575,11 +575,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "MNTV (1080p)",
-      "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "MTV International (576p)",
       "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "reason": "HTTP 403"
@@ -628,6 +623,11 @@
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "News State UP & UK (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSSTATEUPUK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "NewsX World (576p)",
