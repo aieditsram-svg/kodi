@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 08:04 UTC",
-  "fingerprint": "b61d8cbc98ddb2f263554ab57838689d",
+  "updated_at": "2026-12-16 03:40 UTC",
+  "fingerprint": "bb66ece8ad0e55f53886ee2f0a699146",
   "total": 1832,
-  "working": 1668,
-  "in_grace_period": 28,
-  "dead": 164,
-  "hd_channels": 665,
+  "working": 1664,
+  "in_grace_period": 56,
+  "dead": 168,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 87,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -29,23 +29,23 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
-      "hd": 54
+      "working": 129,
+      "hd": 55
     },
     "Gujarati": {
       "total": 47,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Hindi": {
       "total": 711,
-      "working": 641,
-      "hd": 237
+      "working": 637,
+      "hd": 234
     },
     "Kannada": {
       "total": 68,
       "working": 63,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 130,
-      "hd": 53
+      "working": 129,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
       "working": 43,
-      "hd": 19
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -90,12 +90,12 @@
     "Tamil": {
       "total": 160,
       "working": 146,
-      "hd": 70
+      "hd": 66
     },
     "Telugu": {
       "total": 179,
       "working": 163,
-      "hd": 62
+      "hd": 60
     },
     "Urdu": {
       "total": 21,
@@ -143,6 +143,11 @@
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "All Time Movies (576p)",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Anand Wari TV (576p)",
@@ -203,6 +208,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -405,11 +415,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Harvest USA (576p)",
-      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Hi Dost! (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HHIDOST/index.m3u8",
       "reason": "HTTP 403"
@@ -585,6 +590,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "N Vision (1080p)",
+      "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -733,6 +743,16 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
