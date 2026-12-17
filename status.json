@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 15:36 UTC",
-  "fingerprint": "cea57d4b62e90146e82d2554f38c4620",
+  "updated_at": "2026-12-17 19:57 UTC",
+  "fingerprint": "a7ae8aa41ccd4cbd57926f3d8e5c6c7a",
   "total": 1832,
-  "working": 1628,
-  "in_grace_period": 9,
-  "dead": 204,
+  "working": 1629,
+  "in_grace_period": 14,
+  "dead": 203,
   "hd_channels": 648,
   "languages": {
     "Assamese": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 634,
+      "working": 636,
       "hd": 234
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 124,
-      "hd": 51
+      "working": 123,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 160,
       "working": 150,
-      "hd": 54
+      "hd": 55
     },
     "Santali": {
       "total": 2,
@@ -273,11 +273,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Dangal TV (576p)",
@@ -673,11 +668,6 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -1108,6 +1098,11 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Malabar Channel Live (720p)",
+      "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
