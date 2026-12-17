@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 19:57 UTC",
-  "fingerprint": "a7ae8aa41ccd4cbd57926f3d8e5c6c7a",
+  "updated_at": "2026-12-17 23:27 UTC",
+  "fingerprint": "8807ba916f2eef4a2c0cb097705f6d2b",
   "total": 1832,
   "working": 1629,
-  "in_grace_period": 14,
+  "in_grace_period": 16,
   "dead": 203,
-  "hd_channels": 648,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,12 +14,12 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 85,
+      "working": 86,
       "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
-      "working": 32,
+      "working": 31,
       "hd": 12
     },
     "Chhattisgarhi": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 636,
+      "working": 638,
       "hd": 234
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
-      "hd": 50
+      "working": 122,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 150,
-      "hd": 55
+      "working": 149,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -185,14 +185,14 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Bhojpuri (1080p)",
+      "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -273,11 +273,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -550,11 +545,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
@@ -587,7 +577,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -743,6 +733,11 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1047,6 +1042,11 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "World Punjabi TV (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVWPNWORLDPUNJABI/index.m3u8",
       "reason": "HTTP 404"
     },
     {
