@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16 22:28 UTC",
-  "fingerprint": "61002da5c34f5454400178ad9bf4f9c1",
+  "updated_at": "2026-12-17 02:43 UTC",
+  "fingerprint": "e8e801d294cdfed39c0d9bf4041997ab",
   "total": 1832,
-  "working": 1635,
-  "in_grace_period": 17,
-  "dead": 197,
-  "hd_channels": 646,
+  "working": 1630,
+  "in_grace_period": 19,
+  "dead": 202,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
+      "working": 127,
       "hd": 55
     },
     "Gujarati": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 638,
+      "working": 636,
       "hd": 233
     },
     "Kannada": {
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 151,
-      "hd": 55
+      "working": 150,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 139,
+      "working": 138,
       "hd": 65
     },
     "Telugu": {
@@ -188,6 +188,16 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Movies (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "B4U Movies (576p)",
+      "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -545,6 +555,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "M Nadu TV (576p)",
+      "url": "https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Madha TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMADHATV/index.m3u8",
       "reason": "HTTP 403"
@@ -613,6 +628,11 @@
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Mirror Now (720p)",
+      "url": "https://pubads.g.doubleclick.net/ssai/event/DXkHhH2QSnma-HnE3QJqlA/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Mojo TV (576p)",
@@ -803,6 +823,11 @@
       "name": "Rupasi Bangla (576p)",
       "url": "https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Saang (720p)",
+      "url": "https://samitaorigin.tangotv.in/SAANGTV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sadhna Plus News (576p)",
