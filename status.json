@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18 19:56 UTC",
-  "fingerprint": "7388d47b033f4659b33d89a9f782e0aa",
+  "updated_at": "2026-12-18 23:22 UTC",
+  "fingerprint": "e74c814632dd05cb1e044fe15b4024d7",
   "total": 1832,
-  "working": 1628,
-  "in_grace_period": 19,
-  "dead": 204,
-  "hd_channels": 646,
+  "working": 1625,
+  "in_grace_period": 15,
+  "dead": 207,
+  "hd_channels": 642,
   "languages": {
     "Assamese": {
       "total": 44,
       "working": 43,
-      "hd": 14
+      "hd": 13
     },
     "Bengali": {
       "total": 98,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 637,
-      "hd": 234
+      "working": 635,
+      "hd": 232
     },
     "Kannada": {
       "total": 68,
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 179,
-      "working": 157,
-      "hd": 60
+      "working": 156,
+      "hd": 59
     },
     "Urdu": {
       "total": 21,
@@ -175,6 +175,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Anjali TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Asianet Middle East (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8",
       "reason": "HTTP 403"
@@ -198,11 +203,6 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -283,6 +283,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "DD Arun Prabha (576p)",
+      "url": "https://fta.ektv.in/live/203/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -545,6 +550,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "KBC News (1080p)",
+      "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kerala Today TV (1080p)",
       "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
       "reason": "HTTP 404"
@@ -742,7 +752,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Powervision TV (576p)",
@@ -923,6 +933,11 @@
       "name": "Shubhsandesh TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHSANDESH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sindh TV (720p)",
+      "url": "https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Siri Kannada (576p)",
