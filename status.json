@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 14:22 UTC",
-  "fingerprint": "d6aa944eaa75925382b2ab21720f7e85",
+  "updated_at": "2026-12-19 18:39 UTC",
+  "fingerprint": "4d76f29c2e1a9cb7138eeb7531cf0ad5",
   "total": 1833,
-  "working": 1627,
-  "in_grace_period": 19,
-  "dead": 206,
+  "working": 1624,
+  "in_grace_period": 17,
+  "dead": 209,
   "hd_channels": 647,
   "languages": {
     "Assamese": {
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 86,
+      "working": 85,
       "hd": 44
     },
     "Bhojpuri": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 635,
+      "working": 633,
       "hd": 231
     },
     "Kannada": {
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 124,
+      "working": 123,
       "hd": 51
     },
     "Marathi": {
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 138,
+      "working": 139,
       "hd": 66
     },
     "Telugu": {
@@ -170,11 +170,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Asianet Middle East (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8",
       "reason": "HTTP 403"
@@ -198,6 +193,16 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Movies (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "B4U Movies (576p)",
+      "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -550,11 +555,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Kerala Today TV (1080p)",
-      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -747,6 +747,11 @@
     {
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -945,6 +950,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Sony Aath (1080p)",
+      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
@@ -1057,6 +1067,11 @@
     {
       "name": "VCV (720p) [Not 24/7]",
       "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Vision (576p)",
+      "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
