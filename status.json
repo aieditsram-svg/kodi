@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18 23:22 UTC",
-  "fingerprint": "e74c814632dd05cb1e044fe15b4024d7",
-  "total": 1832,
-  "working": 1625,
-  "in_grace_period": 15,
-  "dead": 207,
-  "hd_channels": 642,
+  "updated_at": "2026-12-19 02:25 UTC",
+  "fingerprint": "41dec3ff5b47c634c06a17b48b65ea26",
+  "total": 1833,
+  "working": 1628,
+  "in_grace_period": 14,
+  "dead": 205,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
       "working": 43,
-      "hd": 13
+      "hd": 14
     },
     "Bengali": {
       "total": 98,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 140,
-      "working": 127,
-      "hd": 55
+      "total": 141,
+      "working": 128,
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 121,
-      "hd": 48
+      "working": 123,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
@@ -592,7 +592,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -747,11 +747,6 @@
     {
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -963,11 +958,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
