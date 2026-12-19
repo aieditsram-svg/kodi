@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 08:18 UTC",
-  "fingerprint": "912fe0637036c9406b0fe368242d649d",
+  "updated_at": "2026-12-19 14:22 UTC",
+  "fingerprint": "d6aa944eaa75925382b2ab21720f7e85",
   "total": 1833,
-  "working": 1625,
+  "working": 1627,
   "in_grace_period": 19,
-  "dead": 208,
+  "dead": 206,
   "hd_channels": 647,
   "languages": {
     "Assamese": {
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 85,
+      "working": 86,
       "hd": 44
     },
     "Bhojpuri": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 634,
+      "working": 635,
       "hd": 231
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
-      "hd": 50
+      "working": 124,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
-      "hd": 55
+      "working": 147,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 137,
+      "working": 138,
       "hd": 66
     },
     "Telugu": {
@@ -492,7 +492,7 @@
     {
       "name": "INews (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "INews (576p)",
@@ -560,9 +560,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
+      "name": "Knock Bhakti (1080p)",
+      "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Kolkata TV (576p)",
@@ -592,7 +592,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -675,11 +675,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -740,11 +735,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "OM TV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Only Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
       "reason": "HTTP 403"
@@ -763,11 +753,6 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -998,6 +983,11 @@
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Tabbar Hits (576p)",
