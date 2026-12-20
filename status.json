@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 00:02 UTC",
-  "fingerprint": "eb62925221832607ded0c0229a2c3319",
-  "total": 1833,
-  "working": 1620,
-  "in_grace_period": 19,
-  "dead": 213,
-  "hd_channels": 641,
+  "updated_at": "2026-12-20 04:46 UTC",
+  "fingerprint": "4bf6a4e035045677a1a7a023061261fe",
+  "total": 1834,
+  "working": 1626,
+  "in_grace_period": 16,
+  "dead": 208,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -28,18 +28,18 @@
       "hd": 1
     },
     "English": {
-      "total": 141,
-      "working": 128,
+      "total": 142,
+      "working": 129,
       "hd": 56
     },
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 17
+      "hd": 18
     },
     "Hindi": {
-      "total": 711,
-      "working": 633,
+      "total": 712,
+      "working": 634,
       "hd": 231
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 122,
-      "hd": 50
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 29,
-      "working": 22,
-      "hd": 13
+      "working": 23,
+      "hd": 14
     },
     "Punjabi": {
       "total": 160,
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 136,
-      "hd": 63
+      "working": 139,
+      "hd": 66
     },
     "Telugu": {
       "total": 179,
@@ -238,6 +238,11 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -535,11 +540,6 @@
       "reason": "URLError"
     },
     {
-      "name": "K7 Keralam Channel (1080p)",
-      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "K News India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -602,7 +602,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -715,11 +715,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 24 (576p)",
-      "url": "http://tvsen5.aynascope.net/News24/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "News Hour (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8",
       "reason": "HTTP 404"
@@ -820,16 +815,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Raj Digital Plus (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Raj Musix Tamil (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Raj Musix Telugu (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8",
       "reason": "HTTP 403"
@@ -837,11 +822,6 @@
     {
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Raj TV (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -988,11 +968,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
