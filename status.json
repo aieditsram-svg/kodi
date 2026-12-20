@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 15:46 UTC",
-  "fingerprint": "f82d48d72d86ac55682384ffd2227c08",
+  "updated_at": "2026-12-20 19:38 UTC",
+  "fingerprint": "dfebbd996b7a0b5980d5086d269043a4",
   "total": 1834,
-  "working": 1622,
-  "in_grace_period": 22,
-  "dead": 212,
-  "hd_channels": 644,
+  "working": 1621,
+  "in_grace_period": 13,
+  "dead": 213,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 632,
-      "hd": 230
+      "working": 630,
+      "hd": 229
     },
     "Kannada": {
       "total": 68,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 148,
+      "working": 149,
       "hd": 54
     },
     "Santali": {
@@ -113,6 +113,11 @@
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "7X Music (360p)",
+      "url": "https://cdn2.in/7xPunjabihls/live.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "9X Jalwa (576p)",
@@ -293,11 +298,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -575,11 +575,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Knock Bhakti (1080p)",
       "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
       "reason": "URLError"
@@ -612,7 +607,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -910,6 +905,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -990,6 +990,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Steelbird Music (720p) [Not 24/7]",
+      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -1011,17 +1016,17 @@
     },
     {
       "name": "Taaza TV (576p)",
+      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Taaza TV (576p)",
       "url": "https://tvsen7.aynaott.com/TaazaTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
