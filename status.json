@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21 01:38 UTC",
-  "fingerprint": "73fcf42a8901431f88253f2ddb0d9587",
+  "updated_at": "2026-12-21 07:53 UTC",
+  "fingerprint": "99f57333b7f2639ba971db9959bb990a",
   "total": 1834,
-  "working": 1617,
-  "in_grace_period": 20,
-  "dead": 217,
-  "hd_channels": 643,
+  "working": 1621,
+  "in_grace_period": 16,
+  "dead": 213,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 85,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 626,
-      "hd": 229
+      "working": 630,
+      "hd": 231
     },
     "Kannada": {
       "total": 68,
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
+      "working": 124,
       "hd": 51
     },
     "Marathi": {
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 147,
       "hd": 54
     },
     "Santali": {
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 138,
+      "working": 139,
       "hd": 66
     },
     "Telugu": {
@@ -175,11 +175,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Asianet Middle East (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8",
       "reason": "HTTP 403"
@@ -205,16 +200,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Movies (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVB4UMOVIES/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "B4U Movies (576p)",
-      "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
@@ -237,16 +222,6 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat24 (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVBHARAT24/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat24 (576p)",
-      "url": "https://streams.tangotv.in/BHARAT24/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -622,7 +597,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -1035,6 +1010,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
       "reason": "TimeoutError"
@@ -1100,11 +1080,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Vision (576p)",
-      "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Vissa TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
       "reason": "HTTP 403"
@@ -1112,6 +1087,11 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "World Punjabi TV (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVWPNWORLDPUNJABI/index.m3u8",
       "reason": "HTTP 404"
     },
     {
