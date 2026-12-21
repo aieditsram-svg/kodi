@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 22:49 UTC",
-  "fingerprint": "aa7d18d918bc69b3fe0008a8039994d2",
+  "updated_at": "2026-12-21 01:38 UTC",
+  "fingerprint": "73fcf42a8901431f88253f2ddb0d9587",
   "total": 1834,
-  "working": 1621,
-  "in_grace_period": 14,
-  "dead": 213,
+  "working": 1617,
+  "in_grace_period": 20,
+  "dead": 217,
   "hd_channels": 643,
   "languages": {
     "Assamese": {
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 86,
+      "working": 85,
       "hd": 43
     },
     "Bhojpuri": {
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 143,
-      "working": 130,
+      "working": 129,
       "hd": 56
     },
     "Gujarati": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 628,
+      "working": 626,
       "hd": 229
     },
     "Kannada": {
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 124,
+      "working": 123,
       "hd": 51
     },
     "Marathi": {
@@ -622,7 +622,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -980,6 +980,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Sony Aath (1080p)",
+      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
@@ -1095,6 +1100,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Vision (576p)",
+      "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Vissa TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
       "reason": "HTTP 403"
@@ -1158,6 +1168,16 @@
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Discovery Science (576p)",
+      "url": "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "NDTV India (720p)",
+      "url": "http://edge01.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
