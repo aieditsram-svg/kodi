@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22 23:30 UTC",
-  "fingerprint": "396b1aaf6786b135825ac913a60aa444",
-  "total": 1834,
-  "working": 1613,
-  "in_grace_period": 19,
-  "dead": 221,
+  "updated_at": "2026-12-23 03:34 UTC",
+  "fingerprint": "c233be904a2e76e7a392eed1267625de",
+  "total": 1833,
+  "working": 1608,
+  "in_grace_period": 14,
+  "dead": 225,
   "hd_channels": 640,
   "languages": {
     "Assamese": {
@@ -18,7 +18,7 @@
       "hd": 42
     },
     "Bhojpuri": {
-      "total": 33,
+      "total": 32,
       "working": 31,
       "hd": 12
     },
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 629,
-      "hd": 230
+      "working": 628,
+      "hd": 232
     },
     "Kannada": {
       "total": 68,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 120,
-      "hd": 50
+      "working": 119,
+      "hd": 49
     },
     "Marathi": {
       "total": 44,
@@ -74,12 +74,12 @@
     },
     "Other": {
       "total": 26,
-      "working": 20,
-      "hd": 12
+      "working": 19,
+      "hd": 11
     },
     "Punjabi": {
       "total": 160,
-      "working": 146,
+      "working": 145,
       "hd": 53
     },
     "Santali": {
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 180,
-      "working": 158,
+      "working": 157,
       "hd": 60
     },
     "Urdu": {
@@ -218,11 +218,6 @@
       "name": "Ayush TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Bhojpuri (1080p)",
-      "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
@@ -665,6 +660,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Metro TV (1080p)",
+      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
@@ -793,6 +793,11 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -956,6 +961,16 @@
     },
     {
       "name": "Shemaroo TV (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
       "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
       "reason": "HTTP 404"
     },
@@ -1060,6 +1075,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
       "reason": "TimeoutError"
@@ -1098,11 +1118,6 @@
       "name": "TNP News (1080p)",
       "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "TNP News (1080p)",
-      "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
@@ -1193,6 +1208,11 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
