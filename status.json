@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24 02:41 UTC",
-  "fingerprint": "85010a94e85bd4821313b692e9c5c046",
+  "updated_at": "2026-12-24 09:24 UTC",
+  "fingerprint": "434210cfee3cce66cd300241afb7865d",
   "total": 1835,
-  "working": 1615,
-  "in_grace_period": 19,
-  "dead": 220,
-  "hd_channels": 639,
+  "working": 1617,
+  "in_grace_period": 24,
+  "dead": 218,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 86,
-      "hd": 42
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 145,
-      "working": 130,
+      "working": 131,
       "hd": 57
     },
     "Gujarati": {
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 715,
       "working": 634,
-      "hd": 232
+      "hd": 233
     },
     "Kannada": {
       "total": 70,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 122,
-      "hd": 51
+      "working": 121,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
       "working": 40,
-      "hd": 16
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -79,12 +79,12 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 146,
+      "working": 148,
       "hd": 54
     },
     "Santali": {
       "total": 2,
-      "working": 1,
+      "working": 2,
       "hd": 1
     },
     "Tamil": {
@@ -95,11 +95,11 @@
     "Telugu": {
       "total": 182,
       "working": 160,
-      "hd": 61
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
-      "working": 18,
+      "working": 19,
       "hd": 6
     }
   },
@@ -248,11 +248,6 @@
       "name": "Bharat Express (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Express (480p)",
-      "url": "https://stream1.livebox.co.in/VCAREhls/live.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Bharat Samachar (576p)",
@@ -585,11 +580,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "KTV Bangla (720p)",
-      "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Laxmi TV Gujarati (576p)",
       "url": "http://27.124.71.27/Sun_Bangla/index.m3u8",
       "reason": "HTTP 404"
@@ -695,16 +685,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Namdhari (404p) [Not 24/7]",
-      "url": "https://namdhari.tv/live/sbs1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Namdhari TV (576p)",
-      "url": "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -792,7 +772,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -925,6 +905,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -1023,6 +1008,11 @@
       "name": "Steelbird Music (720p) [Not 24/7]",
       "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
