@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24 09:24 UTC",
-  "fingerprint": "434210cfee3cce66cd300241afb7865d",
+  "updated_at": "2026-12-24 16:43 UTC",
+  "fingerprint": "0c55293ad754997f0bf02582ca36d3a2",
   "total": 1835,
-  "working": 1617,
-  "in_grace_period": 24,
-  "dead": 218,
-  "hd_channels": 643,
+  "working": 1619,
+  "in_grace_period": 16,
+  "dead": 216,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 86,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 634,
+      "working": 633,
       "hd": 233
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 121,
-      "hd": 50
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
       "total": 45,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 26,
-      "working": 19,
-      "hd": 11
+      "working": 20,
+      "hd": 12
     },
     "Punjabi": {
       "total": 160,
@@ -170,11 +170,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -218,6 +213,11 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -552,7 +552,7 @@
     {
       "name": "Kanak News (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/kanaknews/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Kappa TV (576p)",
@@ -695,6 +695,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -768,11 +773,6 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1080,11 +1080,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "TNP News (1080p)",
-      "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
       "url": "https://deltatesttatasky.akamaized.net/out/i/968284.m3u8",
       "reason": "HTTP 403"
@@ -1173,11 +1168,6 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Citi Channel Online (720p)",
-      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
