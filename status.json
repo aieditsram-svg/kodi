@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24 16:43 UTC",
-  "fingerprint": "0c55293ad754997f0bf02582ca36d3a2",
+  "updated_at": "2026-12-24 21:37 UTC",
+  "fingerprint": "d4af48a3e6071b1dfe7be903001fd614",
   "total": 1835,
-  "working": 1619,
-  "in_grace_period": 16,
-  "dead": 216,
-  "hd_channels": 644,
+  "working": 1615,
+  "in_grace_period": 8,
+  "dead": 220,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 145,
-      "working": 131,
-      "hd": 57
+      "working": 130,
+      "hd": 58
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 633,
-      "hd": 233
+      "working": 630,
+      "hd": 232
     },
     "Kannada": {
       "total": 70,
@@ -99,7 +99,7 @@
     },
     "Urdu": {
       "total": 21,
-      "working": 19,
+      "working": 18,
       "hd": 6
     }
   },
@@ -158,6 +158,11 @@
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Aastha (576p)",
+      "url": "https://fta.ektv.in/live/338/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ABN Andhra Jyoti (720p)",
@@ -490,6 +495,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Ind 24 (720p)",
+      "url": "https://livestream.jswk.online/ind24/live/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -693,11 +703,6 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -950,6 +955,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1117,6 +1132,11 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zainabia Channel",
+      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
