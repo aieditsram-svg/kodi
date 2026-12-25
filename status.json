@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 15:44 UTC",
-  "fingerprint": "410978788a0103af20b5a89249ad49f8",
+  "updated_at": "2026-12-25 20:55 UTC",
+  "fingerprint": "15d8191a13b3c6fec8e9ed6e6aad9063",
   "total": 1837,
-  "working": 1621,
-  "in_grace_period": 19,
-  "dead": 216,
-  "hd_channels": 644,
+  "working": 1620,
+  "in_grace_period": 20,
+  "dead": 217,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 44
+      "working": 87,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 637,
-      "hd": 233
+      "working": 635,
+      "hd": 232
     },
     "Kannada": {
       "total": 70,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 160,
       "working": 148,
-      "hd": 53
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -225,6 +225,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
@@ -247,6 +252,11 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Bharat AtoZ (720p)",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -322,11 +332,6 @@
     {
       "name": "Dhool TV (576p)",
       "url": "https://fta.ektv.in/live/631/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Dhoom Music (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -657,6 +662,11 @@
     {
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "ME24 Tamil (720p)",
+      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -1168,11 +1178,6 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "ME24 Tamil (720p)",
-      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
