@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26 18:39 UTC",
-  "fingerprint": "e673f861b33d2816f2d6d61ebcf12884",
+  "updated_at": "2026-12-26 22:26 UTC",
+  "fingerprint": "088b9f75b4b6c525b2e070bbe5d7a89d",
   "total": 1837,
-  "working": 1619,
-  "in_grace_period": 12,
-  "dead": 218,
-  "hd_channels": 644,
+  "working": 1620,
+  "in_grace_period": 37,
+  "dead": 217,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 635,
+      "working": 636,
       "hd": 233
     },
     "Kannada": {
@@ -49,8 +49,8 @@
     },
     "Konkani": {
       "total": 3,
-      "working": 2,
-      "hd": 1
+      "working": 3,
+      "hd": 2
     },
     "Malayalam": {
       "total": 147,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 139,
+      "working": 138,
       "hd": 67
     },
     "Telugu": {
@@ -220,14 +220,14 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "Bansal News (720p)",
-      "url": "https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8",
-      "reason": "HTTP 401"
     },
     {
       "name": "Bansal News (576p)",
@@ -490,6 +490,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Hosanna TV (720p)",
+      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -715,11 +720,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -858,11 +858,6 @@
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "RDX Goa (720p) [Geo-blocked]",
-      "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
-      "reason": "HTTP 401"
     },
     {
       "name": "Reporter TV (576p)",
