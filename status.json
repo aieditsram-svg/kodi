@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 13:56 UTC",
-  "fingerprint": "3f0e4fcbff06004040e3f765ea83a7c9",
+  "updated_at": "2026-12-26 18:39 UTC",
+  "fingerprint": "e673f861b33d2816f2d6d61ebcf12884",
   "total": 1837,
-  "working": 1622,
-  "in_grace_period": 11,
-  "dead": 215,
+  "working": 1619,
+  "in_grace_period": 12,
+  "dead": 218,
   "hd_channels": 644,
   "languages": {
     "Assamese": {
@@ -35,11 +35,11 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 17
+      "hd": 16
     },
     "Hindi": {
       "total": 717,
-      "working": 637,
+      "working": 635,
       "hd": 233
     },
     "Kannada": {
@@ -75,7 +75,7 @@
     "Other": {
       "total": 26,
       "working": 20,
-      "hd": 11
+      "hd": 12
     },
     "Punjabi": {
       "total": 160,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 140,
+      "working": 139,
       "hd": 67
     },
     "Telugu": {
@@ -188,6 +188,11 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Angel TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Cinema (576p)",
@@ -958,6 +963,16 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
