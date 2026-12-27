@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 14:53 UTC",
-  "fingerprint": "76c6d4ae37686954dcfc772047bcc66a",
+  "updated_at": "2026-12-27 19:22 UTC",
+  "fingerprint": "3e44ec1a39b38bfb7faafb27540d7156",
   "total": 1842,
   "working": 1625,
-  "in_grace_period": 11,
+  "in_grace_period": 16,
   "dead": 217,
-  "hd_channels": 645,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -40,12 +40,12 @@
     "Hindi": {
       "total": 720,
       "working": 637,
-      "hd": 232
+      "hd": 233
     },
     "Kannada": {
       "total": 70,
-      "working": 61,
-      "hd": 25
+      "working": 62,
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 148,
+      "working": 147,
       "hd": 54
     },
     "Santali": {
@@ -138,6 +138,11 @@
       "name": "9X Tashan (1080p)",
       "url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "9X Tashan (576p)",
+      "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "9XM (1080p)",
@@ -260,11 +265,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -308,6 +308,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -702,11 +707,6 @@
     {
       "name": "N Vision (1080p)",
       "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "Namma Bangalore (1080p)",
-      "url": "https://stream.ottlive.co.in/nammatv/index.m3u8",
       "reason": "TimeoutError"
     },
     {
