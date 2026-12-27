@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26 22:26 UTC",
-  "fingerprint": "088b9f75b4b6c525b2e070bbe5d7a89d",
-  "total": 1837,
-  "working": 1620,
-  "in_grace_period": 37,
-  "dead": 217,
-  "hd_channels": 645,
+  "updated_at": "2026-12-27 01:47 UTC",
+  "fingerprint": "a6dff871073b22ce9361c4266a99d637",
+  "total": 1842,
+  "working": 1626,
+  "in_grace_period": 17,
+  "dead": 216,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -13,8 +13,8 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 100,
-      "working": 86,
+      "total": 101,
+      "working": 87,
       "hd": 45
     },
     "Bhojpuri": {
@@ -35,11 +35,11 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 17
     },
     "Hindi": {
-      "total": 717,
-      "working": 636,
+      "total": 720,
+      "working": 641,
       "hd": 233
     },
     "Kannada": {
@@ -58,9 +58,9 @@
       "hd": 50
     },
     "Marathi": {
-      "total": 45,
-      "working": 40,
-      "hd": 17
+      "total": 46,
+      "working": 41,
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -74,7 +74,7 @@
     },
     "Other": {
       "total": 26,
-      "working": 20,
+      "working": 19,
       "hd": 12
     },
     "Punjabi": {
@@ -720,6 +720,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network Payyanur (576p)",
+      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -958,16 +963,6 @@
       "name": "Shemaroo Marathi Bana (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSHEMAROOMARATHIBANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
