@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 23:02 UTC",
-  "fingerprint": "779a7eb367b476edb45700cd6a038155",
-  "total": 1842,
-  "working": 1628,
-  "in_grace_period": 26,
-  "dead": 214,
-  "hd_channels": 645,
+  "updated_at": "2026-12-28 02:46 UTC",
+  "fingerprint": "4b1e6a7a603147254b33c79aa0d3a3b6",
+  "total": 1835,
+  "working": 1619,
+  "in_grace_period": 24,
+  "dead": 216,
+  "hd_channels": 642,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -13,8 +13,8 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 101,
-      "working": 88,
+      "total": 100,
+      "working": 87,
       "hd": 43
     },
     "Bhojpuri": {
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 147,
-      "working": 132,
-      "hd": 58
+      "total": 146,
+      "working": 131,
+      "hd": 57
     },
     "Gujarati": {
       "total": 47,
@@ -38,9 +38,9 @@
       "hd": 17
     },
     "Hindi": {
-      "total": 720,
-      "working": 640,
-      "hd": 233
+      "total": 715,
+      "working": 632,
+      "hd": 230
     },
     "Kannada": {
       "total": 70,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 123,
-      "hd": 51
+      "working": 124,
+      "hd": 52
     },
     "Marathi": {
-      "total": 46,
-      "working": 41,
-      "hd": 18
+      "total": 45,
+      "working": 40,
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -710,6 +710,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -773,11 +778,6 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1026,6 +1026,11 @@
     },
     {
       "name": "Taaza TV (576p)",
+      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Taaza TV (576p)",
       "url": "https://tvsen7.aynaott.com/TaazaTV/index.m3u8",
       "reason": "HTTP 403"
     },
@@ -1083,6 +1088,11 @@
       "name": "TV5 News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlTV5NEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "UP NOW (720p)",
+      "url": "http://45.122.122.61:8080/UPNOW/video.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Valam TV Dayro (576p)",
