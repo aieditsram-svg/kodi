@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 21:00 UTC",
-  "fingerprint": "661f1eba0b04d3aa7654134f393e3979",
-  "total": 1842,
-  "working": 1629,
-  "in_grace_period": 15,
-  "dead": 213,
+  "updated_at": "2026-12-29 03:36 UTC",
+  "fingerprint": "3a9def92f5ea5beaec4f089a9bf2ed8c",
+  "total": 1839,
+  "working": 1627,
+  "in_grace_period": 12,
+  "dead": 212,
   "hd_channels": 646,
   "languages": {
     "Assamese": {
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 721,
       "working": 642,
-      "hd": 235
+      "hd": 236
     },
     "Kannada": {
       "total": 70,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 123,
-      "hd": 51
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
@@ -69,11 +69,11 @@
     },
     "Odia": {
       "total": 33,
-      "working": 29,
+      "working": 28,
       "hd": 11
     },
     "Other": {
-      "total": 26,
+      "total": 23,
       "working": 20,
       "hd": 12
     },
@@ -250,6 +250,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
       "reason": "HTTP 404"
@@ -353,21 +358,6 @@
       "name": "Fakt Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlFAKTMARATHI/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "FashionTV (576p)",
-      "url": "https://fta.ektv.in/live/144/144_0.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "FashionTV (576p)",
-      "url": "https://fta.ektv.in/live/332/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "FashionTV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "FashionTV (576p)",
@@ -550,6 +540,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Kerala Today TV (1080p)",
+      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -628,6 +623,11 @@
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "MBC TV (576p)",
+      "url": "https://samitaorigin.tangotv.in/MBCTV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
@@ -1037,11 +1037,6 @@
     {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "Thanima (1080p)",
-      "url": "https://live.skystream.in/live/thanimatvtvm/index.m3u8",
       "reason": "TimeoutError"
     },
     {
