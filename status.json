@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 07:10 UTC",
-  "fingerprint": "9fb4c06aed2d15d2da9fe179bfcdc7b8",
+  "updated_at": "2026-12-30 15:04 UTC",
+  "fingerprint": "f979a38e9348bcdee676a23b4c57ffd4",
   "total": 1838,
-  "working": 1618,
-  "in_grace_period": 17,
-  "dead": 220,
-  "hd_channels": 641,
+  "working": 1622,
+  "in_grace_period": 45,
+  "dead": 216,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -35,12 +35,12 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 17
+      "hd": 18
     },
     "Hindi": {
       "total": 721,
-      "working": 636,
-      "hd": 231
+      "working": 640,
+      "hd": 236
     },
     "Kannada": {
       "total": 70,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 183,
       "working": 161,
-      "hd": 62
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -720,11 +720,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -773,16 +768,6 @@
       "name": "NewsX World (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "NH BollyFlix (1080p)",
-      "url": "https://jmp2.uk/stvp-IN46000140Q",
-      "reason": "HTTP 429"
-    },
-    {
-      "name": "NH BollyRaga (1080p)",
-      "url": "https://jmp2.uk/stvp-IN460001373",
-      "reason": "HTTP 429"
     },
     {
       "name": "Non Stop Bharat (576p)",
@@ -1027,11 +1012,6 @@
     {
       "name": "SRK TV (1080p)",
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Steelbird Music (720p) [Not 24/7]",
-      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
       "reason": "HTTP 404"
     },
     {
