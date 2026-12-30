@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 19:07 UTC",
-  "fingerprint": "ed791e97ebba8e4ca4765a034d003ed3",
-  "total": 1839,
-  "working": 1625,
-  "in_grace_period": 21,
-  "dead": 214,
-  "hd_channels": 646,
+  "updated_at": "2026-12-30 00:32 UTC",
+  "fingerprint": "1684e84e8af6571bf85d8bb36e900315",
+  "total": 1838,
+  "working": 1621,
+  "in_grace_period": 23,
+  "dead": 217,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 45
+      "working": 85,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -58,9 +58,9 @@
       "hd": 51
     },
     "Marathi": {
-      "total": 45,
-      "working": 41,
-      "hd": 17
+      "total": 44,
+      "working": 40,
+      "hd": 16
     },
     "Nepali": {
       "total": 6,
@@ -69,7 +69,7 @@
     },
     "Odia": {
       "total": 33,
-      "working": 28,
+      "working": 26,
       "hd": 11
     },
     "Other": {
@@ -152,7 +152,7 @@
     {
       "name": "AJ Net News (576p)",
       "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -285,11 +285,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
       "reason": "HTTP 404"
@@ -308,6 +303,11 @@
       "name": "Dhool TV (576p)",
       "url": "https://fta.ektv.in/live/631/master.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Ekamra Bharat Odia (400p)",
+      "url": "https://live.ekamraott.com/bharat/bharat/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Enterr 10 Bangla (576p)",
@@ -570,6 +570,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Kolkata TV (576p)",
+      "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Laxmi TV Gujarati (576p)",
       "url": "http://27.124.71.27/Sun_Bangla/index.m3u8",
       "reason": "HTTP 404"
@@ -710,6 +715,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -763,6 +773,11 @@
       "name": "Non Stop Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "One Paschima (400p)",
+      "url": "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Only Bharat (576p)",
@@ -828,11 +843,6 @@
       "name": "Puthiya Thalaimurai (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPUTHIYATHALAIMURAI/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Q TV (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "R Plus Gold (576p)",
@@ -998,6 +1008,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "SRK TV (1080p)",
+      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sun Surya HD (1080p)",
