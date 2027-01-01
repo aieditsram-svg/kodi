@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31 22:19 UTC",
-  "fingerprint": "6739eb9e02e5bb21b1aa88f41b93b211",
+  "updated_at": "2027-01-01 02:55 UTC",
+  "fingerprint": "a0df7629ee4368cccf4b7f1f58de8e25",
   "total": 1838,
-  "working": 1621,
-  "in_grace_period": 22,
-  "dead": 217,
-  "hd_channels": 645,
+  "working": 1618,
+  "in_grace_period": 21,
+  "dead": 220,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 153,
-      "working": 138,
-      "hd": 59
+      "working": 139,
+      "hd": 60
     },
     "Gujarati": {
       "total": 47,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 641,
+      "working": 639,
       "hd": 236
     },
     "Kannada": {
       "total": 70,
-      "working": 61,
-      "hd": 25
+      "working": 62,
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 123,
+      "working": 121,
       "hd": 51
     },
     "Marathi": {
@@ -195,11 +195,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Ayush TV (360p) [Not 24/7]",
-      "url": "https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
@@ -293,6 +288,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "https://streams.tangotv.in/DANGAL/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -400,6 +400,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Gangaur TV (1080p)",
+      "url": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Goldmines 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8",
       "reason": "HTTP 403"
@@ -468,11 +473,6 @@
       "name": "HNN 24x7 (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "HSTV (720p)",
-      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "IBC 24 (576p)",
@@ -557,6 +557,11 @@
     {
       "name": "KBC News (1080p)",
       "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "KCN Kasargod (576p)",
+      "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -880,6 +885,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Reporter TV (576p)",
+      "url": "https://segment.yuppcdn.net/050522/reporter/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Republic Business (576p) [Geo-blocked]",
       "url": "https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8",
       "reason": "HTTP 403"
@@ -1048,6 +1058,11 @@
       "name": "T News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Taaza TV (576p)",
+      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
