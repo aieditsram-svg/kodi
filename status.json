@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01 02:55 UTC",
-  "fingerprint": "a0df7629ee4368cccf4b7f1f58de8e25",
+  "updated_at": "2027-01-01 10:43 UTC",
+  "fingerprint": "ff88961f6f9ee46669a98715a5c154bb",
   "total": 1838,
-  "working": 1618,
-  "in_grace_period": 21,
-  "dead": 220,
-  "hd_channels": 646,
+  "working": 1620,
+  "in_grace_period": 20,
+  "dead": 218,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 153,
       "working": 139,
-      "hd": 60
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 639,
-      "hd": 236
+      "working": 641,
+      "hd": 235
     },
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -148,11 +148,6 @@
       "name": "ABP Asmita (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlABPASMITA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -288,11 +283,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://streams.tangotv.in/DANGAL/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -890,6 +880,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Reporter TV (576p)",
+      "url": "https://yuppnimresmum.akamaized.net/050522/reporter/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Republic Business (576p) [Geo-blocked]",
       "url": "https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8",
       "reason": "HTTP 403"
@@ -1023,11 +1018,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "STV Haryana News (576p)",
-      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sun Surya HD (1080p)",
