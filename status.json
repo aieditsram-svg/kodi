@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02 00:05 UTC",
-  "fingerprint": "421fbfc778a9205b572cbe99789c77cf",
+  "updated_at": "2027-01-02 05:56 UTC",
+  "fingerprint": "1f63a0acd7a299a9ac5f33ba29bc90ad",
   "total": 1838,
-  "working": 1617,
-  "in_grace_period": 14,
-  "dead": 221,
-  "hd_channels": 642,
+  "working": 1614,
+  "in_grace_period": 15,
+  "dead": 224,
+  "hd_channels": 640,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 640,
-      "hd": 235
+      "working": 638,
+      "hd": 234
     },
     "Kannada": {
       "total": 70,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 122,
-      "hd": 52
+      "working": 121,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -217,6 +217,11 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Bharat AtoZ (720p)",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -598,6 +603,16 @@
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
       "reason": "HTTP 400"
+    },
+    {
+      "name": "Malappuram Cable Vision (1080p)",
+      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Mango (576p)",
+      "url": "https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Manoranjan TV (576p)",
